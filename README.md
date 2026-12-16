@@ -9,13 +9,17 @@ Sicher Latein Anwenden und Können.
 
 ## Installation
 
-Erstrellen sie einen Ordner auf dem Desktop.
-Dort die Datein ``` addLektion ``` und ``` Vokabeltrainer.exe ``` hineinschieben
-
+Erstellen sie einen Ordner auf dem Desktop.
+Dort alle Datein ablegen.
+Führen sie ``` Verknuepfung.exe ``` aus und wählen sie den Pfad zur ``` Vokabeltrainer.exe ```.
+Die Verknüpfung ``` SILAK ``` wird erstellt.
 Die Datei ``` addLektion.exe``` öffnen um die erste Lektion hinzuzufügen.
-Der Ordner ``` lektionsdatein ``` wird erstelklt darin sind alle Lektionen.
+
+Der Ordner ``` lektionsdatein ``` wird erstellt darin sind alle Lektionen enthalten.
 Fügen sie ihre Vokabeln im in der Datei geführtem Format ein.
 
-Um weitere Lektionen hinzuzufügen nochmals ``` addLektion.exe ``` ausführen.
+
     
 ## Nutzung
+
+Um weitere Lektionen hinzuzufügen nochmals ``` addLektion.exe ``` ausführen.
