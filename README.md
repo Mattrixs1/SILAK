@@ -10,6 +10,7 @@ Sicher Latein Anwenden und Können.
 ## Installation
 
 Erstellen sie einen Ordner auf dem Desktop.
+Laden sie das Projekt als ``` .zip ``` Datei herunter.
 Dort alle Datein ablegen.
 Führen sie ``` Verknuepfung.exe ``` aus und wählen sie den Pfad zur ``` Vokabeltrainer.exe ```.
 Die Verknüpfung ``` SILAK ``` wird erstellt.
