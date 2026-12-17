@@ -24,3 +24,7 @@ Fügen sie ihre Vokabeln im in der Datei geführtem Format ein.
 
 Um SILAK zu starten, starten sie die erstellte Verknüpfung.
 Um weitere Lektionen hinzuzufügen nochmals ``` addLektion.exe ``` ausführen.
+
+## Technische Ebene
+
+Alle Datein wurden in Python 3.13 geschrieben und dann mit ``` pyInstaller ``` zu einer ``` .exe ``` Datei formatiert.
